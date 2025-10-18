@@ -9,7 +9,8 @@
  temperatures
 
 
-📌 Project review 
+📌 Project review
+
 ●TRACE is a rescue robot designed to help in disaster situations.
 
 ●It tracks and locates trapped victims using sensors.
@@ -22,6 +23,8 @@
 
 
 🔧Tech Stack 
+
+
 ●Hardware: Arduino / Raspberry Pi (for control and processing)
 
 ●Sensors: GPS, Ultrasonic, Temperature, Gas, and Motion sensors (for tracking and detection)
